@@ -1,0 +1,27 @@
+{
+  "validator": {
+    "name": "Swagger Validator (swagger-validator-v2, swagger-parser)",
+    "image": "swaggerapi/swagger-validator-v2:v2.1.9",
+    "endpoint": "POST /validator/debug",
+    "options": "defaults"
+  },
+  "validated_on": "2026-12-26T21:17:17+01:00",
+  "files": {
+    "flowable-openapi.json": {
+      "messages": [],
+      "schemaValidationMessages": []
+    },
+    "flowable-openapi.yaml": {
+      "messages": [],
+      "schemaValidationMessages": []
+    },
+    "flowable-swagger.json": {
+      "messages": [],
+      "schemaValidationMessages": []
+    },
+    "flowable-swagger.yaml": {
+      "messages": [],
+      "schemaValidationMessages": []
+    }
+  }
+}
